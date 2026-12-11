@@ -20,7 +20,8 @@
         <li><strong>Hesap:</strong> e-posta adresin ve şifren (şifre yalnızca şifrelenmiş olarak saklanır).</li>
         <li><strong>Profil:</strong> adın, üniversiten, kampüsün, isteğe bağlı olarak bölümün ve ülken, uygulama dilin ve "doğrulanmış öğrenci" durumun (üniversite e-postasıyla kayıt olduysan).</li>
         <li><strong>İlanlar:</strong> eşya ve ev ilanlarında yazdığın bilgiler (başlık, açıklama, fiyat/kira, kampüs, semt vb.) ve yüklediğin fotoğraflar.</li>
-        <li><strong>Mesajlar:</strong> diğer kullanıcılarla yazıştığın mesajlar, gönderdiğin fotoğraf ve GIF'ler ve mesajda paylaştığın ilanlar.</li>
+        <li><strong>Mesajlar:</strong> diğer kullanıcılarla yazıştığın mesajlar, gönderdiğin fotoğraf, GIF ve videolar ve mesajda paylaştığın ilanlar. Mesajla gönderilen videolar 20 gün sonra otomatik silinir.</li>
+        <li><strong>Bildirim anahtarı:</strong> bildirimlere izin verirsen telefonuna yeni mesaj bildirimi gönderebilmek için telefonunun bildirim anahtarı (push token).</li>
         <li><strong>Şikâyet ve engellemeler:</strong> şikâyet ettiğin ilan veya kişi, seçtiğin sebep ve yazdığın not; engellediğin kişiler.</li>
       </ul>
 
@@ -42,7 +43,8 @@
       <ul>
         <li><strong>Supabase</strong>: veritabanı, fotoğraf deposu ve giriş sistemi. Sunucular Avrupa Birliği'nde (İrlanda).</li>
         <li><strong>Brevo</strong>: doğrulama ve giriş kodu e-postalarını göndermek için.</li>
-        <li><strong>Expo</strong>: uygulamanın derlenmesi ve dağıtılması için.</li>
+        <li><strong>Expo</strong>: uygulamanın derlenmesi ve dağıtılması için; ayrıca bildirim servisi (Expo Push).</li>
+        <li><strong>Google Firebase Cloud Messaging</strong>: Android telefonlara bildirim ulaştırmak için. Bildirimde gönderenin adı ve mesajın kısa önizlemesi bu servisler üzerinden iletilir.</li>
         <li><strong>Frankfurter</strong> (Avrupa Merkez Bankası kurları): ev ilanlarındaki bütçe süzgeci için günlük döviz kuru. Bu hizmete kişisel veri gönderilmez.</li>
       </ul>
 
@@ -69,7 +71,8 @@
         <li><strong>Account:</strong> your email address and password (the password is only stored encrypted).</li>
         <li><strong>Profile:</strong> your name, university, campus, optionally your department and country, app language, and "verified student" status (if you signed up with a university email).</li>
         <li><strong>Listings:</strong> what you write in marketplace and housing listings (title, description, price/rent, campus, neighbourhood, etc.) and the photos you upload.</li>
-        <li><strong>Messages:</strong> the messages you exchange with other users, the photos and GIFs you send and the listings you share in messages.</li>
+        <li><strong>Messages:</strong> the messages you exchange with other users, the photos, GIFs and videos you send and the listings you share in messages. Videos sent in messages are deleted automatically after 20 days.</li>
+        <li><strong>Notification token:</strong> if you allow notifications, your phone's push token, so we can notify you about new messages.</li>
         <li><strong>Reports and blocks:</strong> the listing or person you report, the reason you choose and the note you write; the people you block.</li>
       </ul>
 
@@ -91,7 +94,8 @@
       <ul>
         <li><strong>Supabase</strong>: database, photo storage and sign-in. Servers are in the European Union (Ireland).</li>
         <li><strong>Brevo</strong>: to send verification and sign-in code emails.</li>
-        <li><strong>Expo</strong>: to build and distribute the app.</li>
+        <li><strong>Expo</strong>: to build and distribute the app, and as the notification service (Expo Push).</li>
+        <li><strong>Google Firebase Cloud Messaging</strong>: to deliver notifications to Android phones. A notification carries the sender's name and a short preview of the message through these services.</li>
         <li><strong>Frankfurter</strong> (European Central Bank rates): daily exchange rates for the housing budget filter. No personal data is sent to this service.</li>
       </ul>
 
